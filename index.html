@@ -3,42 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Motivation Hub</title>
+  <title>RAG Solution with Local LLMs</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0; padding: 0;
-      display: flex; flex-direction: column;
-      justify-content: center; align-items: center;
-      height: 100vh; background: linear-gradient(135deg, #FFD700, #FF6B6B);
-      color: #fff; text-align: center;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #333;
     }
-    h1 { font-size: 3em; margin-bottom: 10px; }
-    p { font-size: 1.3em; max-width: 600px; }
+    header {
+      background: linear-gradient(135deg, #3b82f6, #9333ea);
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { font-size: 1.2rem; }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 { color: #3b82f6; margin-top: 1.5rem; }
+    ul { margin: 1rem 0; padding-left: 1.5rem; }
     .btn {
-      margin-top: 20px;
-      padding: 12px 24px;
-      background: #fff;
-      color: #FF6B6B;
-      font-weight: bold;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: 0.3s;
-      text-decoration: none;
       display: inline-block;
+      margin-top: 1rem;
+      padding: 12px 24px;
+      background: #3b82f6;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
     }
-    .btn:hover { background: #f1f1f1; }
-    .links { margin-top: 30px; }
+    .btn:hover { background: #2563eb; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #eee;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
-  <h1>Rise & Shine 🚀</h1>
-  <p>Welcome to my motivation hub — a space to fuel your journey with daily inspiration.</p>
-  
-  <div class="links">
-    <a href="https://instagram.com/YOURUSERNAME" class="btn">Follow on Instagram</a>
-    <a href="https://weldjx43-coder.github.io/RAG/#contact" class="btn">Contact Me</a>
-  </div>
+  <header>
+    <h1>RAG Solution with Local LLMs</h1>
+    <p>Efficient retrieval-augmented generation powered by open-source models, running fully local.</p>
+  </header>
+
+  <section>
+    <h2>📌 What is RAG?</h2>
+    <p>
+      Retrieval-Augmented Generation (RAG) is an AI technique that combines 
+      a <strong>retriever</strong> (searching relevant context from your documents) 
+      with a <strong>generator</strong> (a large language model that crafts answers).  
+      Instead of relying only on what a model was trained on, RAG lets you query your own data directly.
+    </p>
+
+    <h2>⚙️ Our Solution</h2>
+    <p>
+      This RAG solution runs completely on <strong>local LLMs</strong>, ensuring privacy, security, and 
+      offline availability. No cloud dependence, no data leaks.
+    </p>
+    <ul>
+      <li>Uses <strong>FAISS</strong> or <strong>ChromaDB</strong> as vector stores</li>
+      <li>Supports embedding models like <code>sentence-transformers</code></li>
+      <li>Integrates local LLMs (LLaMA, Mistral, GPT4All, etc.)</li>
+      <li>Lightweight API for integration with apps</li>
+      <li>Runs on laptop, server, or GPU workstation</li>
+    </ul>
+
+    <h2>🚀 How It Works</h2>
+    <ol>
+      <li>📂 Documents are ingested and chunked</li>
+      <li>🔎 Embeddings are generated and stored in a vector DB</li>
+      <li>❓ User submits a query</li>
+      <li>📡 Relevant chunks are retrieved</li>
+      <li>🧠 Local LLM generates an answer, grounded in retrieved context</li>
+    </ol>
+
+    <h2>💡 Benefits</h2>
+    <ul>
+      <li>✅ 100% local — your data never leaves your system</li>
+      <li>✅ Flexible — plug in different LLMs and embedding models</li>
+      <li>✅ Scalable — works from personal notes to enterprise-scale docs</li>
+      <li>✅ Cost-effective — no API fees</li>
+    </ul>
+
+    <h2>📞 Contact</h2>
+    <p>
+      Want to know more or try a demo?  
+      <a href="#contact" class="btn">Get in Touch</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 RAG Local LLMs Project | Built with ❤️ on GitHub Pages
+  </footer>
 </body>
 </html>
